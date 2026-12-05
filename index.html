@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>제니의 여행 영어 · 1일차부터 100일차</title>
+<meta name="description" content="제니Jenny의 여행 영어 100일. 1일차부터 100일차까지 여행지에서 바로 쓰는 영어 3문장과 한국어 해석, 발음 듣기, 유튜브 쇼츠까지 한 페이지에서.">
+<meta name="theme-color" content="#FFF8EE">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FBE6DB'/%3E%3Cpath d='M14 34l36-14-10 30-8-11-18-5z' fill='%23D9603B'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#list">목록으로 바로 가기</a>
+
+<div class="sky" aria-hidden="true"></div>
+
+<header class="site-header">
+  <svg class="header-deco" viewBox="0 0 260 150" aria-hidden="true" focusable="false">
+    <path d="M4 140C56 130 118 98 166 60c18-14 30-22 44-28" fill="none"
+          stroke="#E4C09A" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0.1 11"/>
+    <g transform="translate(206 20) rotate(-14)">
+      <path d="M0 26 52 2 33 36 22 24Z" fill="#D9603B" opacity=".9"/>
+      <path d="M22 24 52 2" stroke="#FFF6EA" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+    <circle cx="74" cy="122" r="3.2" fill="#E4C09A"/>
+    <circle cx="132" cy="90" r="3.2" fill="#E4C09A"/>
+  </svg>
+  <div class="wrap">
+    <p class="brand">
+      <span class="brand-name">제니Jenny</span>
+      <span class="brand-line">여행 영어 · 100일</span>
+    </p>
+    <h1>제니의 여행 영어</h1>
+    <p class="lede">1일차부터 100일차까지, 여행지에서 <strong>바로 쓰는 3문장</strong></p>
+    <ul class="stats">
+      <li><b>100</b>일</li>
+      <li><b>300</b>문장</li>
+      <li><b>82</b>편 영상</li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- 학습 진도 · 발음 설정 -->
+  <section class="panel progress-panel" aria-labelledby="progress-title">
+    <div class="progress-head">
+      <h2 id="progress-title">학습 진도</h2>
+      <p class="progress-value"><b id="learnedCount">0</b> / 100일 <span id="learnedPct">(0%)</span></p>
+    </div>
+    <div class="progress-track" role="progressbar" aria-labelledby="progress-title"
+         aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+      <span class="progress-fill" id="progressFill"></span>
+    </div>
+
+    <div class="progress-actions">
+      <button type="button" class="btn btn-ghost" id="btnContinue">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+        안 외운 날 이어서 공부하기
+      </button>
+    </div>
+
+    <div class="settings">
+      <p class="settings-label" id="rateLabel">발음 속도</p>
+      <div class="seg" role="group" aria-labelledby="rateLabel">
+        <button type="button" class="seg-btn" data-rate="0.7" title="아주 천천히">0.7배</button>
+        <button type="button" class="seg-btn" data-rate="0.8" title="조금 천천히">0.8배</button>
+        <button type="button" class="seg-btn" data-rate="1" title="보통 속도">1.0배</button>
+      </div>
+    </div>
+
+    <div class="panel-foot">
+      <p class="settings-hint">처음엔 0.8배가 듣기 좋아요 · 진도는 이 브라우저에만 저장돼요</p>
+      <button type="button" class="btn btn-quiet" id="btnReset">진도 지우기</button>
+    </div>
+
+    <p class="voice-note" id="voiceNote" hidden></p>
+  </section>
+
+  <!-- 처음 오셨다면 -->
+  <details class="panel guide">
+    <summary>처음이신가요? 사용 방법 보기</summary>
+    <ol>
+      <li><b>찾기</b> — 위 검색창에 <em>25</em>나 <em>호텔</em>을 치면 바로 나옵니다.</li>
+      <li><b>펼치기</b> — 날짜 카드를 누르면 영어 3문장과 한국어 해석이 펼쳐집니다.</li>
+      <li><b>듣기</b> — <em>발음</em> 단추를 누르면 영어로 읽어 줍니다. <em>3문장 연속 듣기</em>로 이어서 들을 수 있어요.</li>
+      <li><b>기록</b> — <em>오늘 외웠어요</em>를 누르면 진도가 쌓입니다. 진도는 이 브라우저에만 저장됩니다.</li>
+    </ol>
+  </details>
+
+</main>
+
+<!-- 검색 · 단계 필터 -->
+<div class="controls-bar">
+  <div class="wrap">
+    <div class="search-row">
+      <label class="sr-only" for="search">날짜·제목·문장 검색</label>
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      <input id="search" type="search" inputmode="search" autocomplete="off"
+             placeholder="일차 · 제목 · 영어 · 한글 찾기">
+      <button type="button" class="search-clear" id="searchClear" aria-label="검색어 지우기" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="chips" id="stageChips" role="group" aria-label="단계별 보기"></div>
+    <p class="result-count" id="resultCount" aria-live="polite">전체 100일</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <section id="list" class="list" aria-label="1일차부터 100일차 목록"></section>
+  <p class="empty" id="empty" hidden>
+    <span class="empty-emoji" aria-hidden="true">🔍</span>
+    찾는 날짜나 문장이 없어요.<br>
+    <button type="button" class="btn btn-ghost" id="btnShowAll">전체 100일 다시 보기</button>
+  </p>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-brand">제니의 여행 영어 <span>· 제니Jenny</span></p>
+    <p>하루 3문장, 100일이면 여행지에서 말이 됩니다.</p>
+    <p class="footer-fine">문장은 《제니의 여행 영어》 기획서 원문을 그대로 옮겼습니다. 인터넷 없이도 열리며, 학습 진도는 이 브라우저에만 저장됩니다.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
