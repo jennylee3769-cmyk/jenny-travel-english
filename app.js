@@ -242,7 +242,7 @@
     if (state.q.trim()) {
       els.resultCount.textContent = '‘' + state.q.trim() + '’ 검색 결과 ' + shown + '일';
     } else if (state.stage !== 'all') {
-      var st = STAGES.filter(function (s) { return s.no === state.stage; })[0];
+      var st = STAGES.filter(function (s) { return String(s.no) === String(state.stage); })[0];
       els.resultCount.textContent = (st ? st.name : '') + ' ' + shown + '일';
     } else {
       els.resultCount.textContent = '전체 100일 · 단계를 고르거나 검색해 보세요';
